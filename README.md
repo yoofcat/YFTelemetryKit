@@ -16,7 +16,7 @@ https://github.com/yoofcat/YFTelemetryKit.git
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/yoofcat/YFTelemetryKit.git", from: "1.0.0"),
+    .package(url: "https://github.com/yoofcat/YFTelemetryKit.git", from: "1.0.1"),
 ]
 ```
 
@@ -119,6 +119,6 @@ YFTelemetry.shared.setEnabled(false, clearPendingEvents: true)
 
 ## 当前版本
 
-- 最新版本：`1.0.0`
+- 最新版本：`1.0.1`
 - 最低支持：`iOS 16.0`
 - 内置 `PrivacyInfo.xcprivacy`，零第三方依赖。

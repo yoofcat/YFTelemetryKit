@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "YFTelemetryKit",
-            url: "https://github.com/yoofcat/YFTelemetryKit/releases/download/1.0.0/YFTelemetryKit.xcframework.zip",
-            checksum: "15468f4c8b89a39fc29b11013f14b8ce7f2f3c7268f12c302e1be7d3074a0b16"
+            url: "https://github.com/yoofcat/YFTelemetryKit/releases/download/1.0.1/YFTelemetryKit.xcframework.zip",
+            checksum: "4ade909fb60832af318d08098de4edf19a3eb760d977dd700ad3e9a4e3d9ff8d"
         ),
     ]
 )
